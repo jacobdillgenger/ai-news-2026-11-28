@@ -1,10 +1,11 @@
 # AI News · 28 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **38** digests · **108** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **39** digests · **109** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 20:35 | 1 | [2026-11-28_2035.md](2026-11-28_2035.md) | Два американских партнёра Nvidia оказались связаны с китайскими компаниями, обходящими эк… |
 | 20:10 | 3 | [2026-11-28_2010.md](2026-11-28_2010.md) | Samsung is testing a feature that changes the angle of photos you’ve already taken |
 | 19:48 | 3 | [2026-11-28_1948.md](2026-11-28_1948.md) | Google научила ИИ определять молекулы по масс-спектрам с точностью 97% — без специальных… |
 | 19:25 | 7 | [2026-11-28_1925.md](2026-11-28_1925.md) | Siemens создаёт ИИ-робота, который самостоятельно распаковывает поставки электронных комп… |
