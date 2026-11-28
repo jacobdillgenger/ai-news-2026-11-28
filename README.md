@@ -1,10 +1,11 @@
 # AI News · 28 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **22** digests · **57** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **23** digests · **61** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 13:28 | 4 | [2026-11-28_1328.md](2026-11-28_1328.md) | Ubisoft потребовал от студий включать ИИ в концепцию каждой новой игры |
 | 13:09 | 5 | [2026-11-28_1309.md](2026-11-28_1309.md) | Kryptografie: KI-Labore sollen brisanten Durchbruch zurückhalten |
 | 12:43 | 1 | [2026-11-28_1243.md](2026-11-28_1243.md) | OpenAI counter-sues Apple over alleged theft of trade secrets |
 | 12:26 | 2 | [2026-11-28_1226.md](2026-11-28_1226.md) | Google Deepmind's "Humanity's First Exam" shows top AI models still fail simple everyday… |
