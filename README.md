@@ -1,10 +1,11 @@
 # AI News · 28 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **13** digests · **26** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **14** digests · **33** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 10:18 | 7 | [2026-11-28_1018.md](2026-11-28_1018.md) | How Adi Vaani's AI Tribal Language Platform is Preserving Bharat's Indigenous Voices |
 | 09:07 | 2 | [2026-11-28_0907.md](2026-11-28_0907.md) | ‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings |
 | 08:49 | 1 | [2026-11-28_0849.md](2026-11-28_0849.md) | Fujitsu везёт в Европу серверы Monaka с 2-нм процессорами: охлаждение потребляет на 80% м… |
 | 08:30 | 5 | [2026-11-28_0830.md](2026-11-28_0830.md) | ИИ-агенты начали атаковать критическую инфраструктуру — Швейцария подтвердила три инциден… |
