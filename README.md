@@ -1,10 +1,11 @@
 # AI News · 28 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **16** digests · **39** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **17** digests · **40** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 11:15 | 1 | [2026-11-28_1115.md](2026-11-28_1115.md) | Android-Integration für ChatGPT: Steuerung von Anrufen, SMS und Medien |
 | 10:56 | 4 | [2026-11-28_1056.md](2026-11-28_1056.md) | Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Paramete… |
 | 10:39 | 2 | [2026-11-28_1039.md](2026-11-28_1039.md) | Tras arrasar en matemáticas y ciberseguridad, la IA tiene nuevo objetivo: liberar las fun… |
 | 10:18 | 7 | [2026-11-28_1018.md](2026-11-28_1018.md) | How Adi Vaani's AI Tribal Language Platform is Preserving Bharat's Indigenous Voices |
