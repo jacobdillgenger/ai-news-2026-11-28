@@ -1,10 +1,11 @@
 # AI News · 28 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **5** digests · **7** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **6** digests · **8** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 05:56 | 1 | [2026-11-28_0556.md](2026-11-28_0556.md) | Woman evicted after landlord's AI assistant told her she could delay rent |
 | 05:31 | 1 | [2026-11-28_0531.md](2026-11-28_0531.md) | Künstliche Intelligenz: Bürgerbeauftragter: KI droht uns zu überlasten |
 | 05:07 | 2 | [2026-11-28_0507.md](2026-11-28_0507.md) | Plongée dans le monde des IA débridées, ces intelligences artificielles déchaînées pouvan… |
 | 04:46 | 1 | [2026-11-28_0446.md](2026-11-28_0446.md) | Anthropic Shares Close Above IPO Price After Two Sessions Below It |
