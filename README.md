@@ -1,10 +1,11 @@
 # AI News · 28 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **17** digests · **40** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **18** digests · **45** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 11:39 | 5 | [2026-11-28_1139.md](2026-11-28_1139.md) | Доказательство гипотезы Римана сократили в 150 раз — и снова без Claude не обошлось |
 | 11:15 | 1 | [2026-11-28_1115.md](2026-11-28_1115.md) | Android-Integration für ChatGPT: Steuerung von Anrufen, SMS und Medien |
 | 10:56 | 4 | [2026-11-28_1056.md](2026-11-28_1056.md) | Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Paramete… |
 | 10:39 | 2 | [2026-11-28_1039.md](2026-11-28_1039.md) | Tras arrasar en matemáticas y ciberseguridad, la IA tiene nuevo objetivo: liberar las fun… |
