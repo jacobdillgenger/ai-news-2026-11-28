@@ -1,10 +1,11 @@
 # AI News · 28 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **35** digests · **95** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **36** digests · **102** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 19:25 | 7 | [2026-11-28_1925.md](2026-11-28_1925.md) | Siemens создаёт ИИ-робота, который самостоятельно распаковывает поставки электронных комп… |
 | 19:00 | 4 | [2026-11-28_1900.md](2026-11-28_1900.md) | ИИ решил проблему квантовой гравитации? Физик из Стэнфордского университета\* вместе с GPT… |
 | 18:39 | 3 | [2026-11-28_1839.md](2026-11-28_1839.md) | ПО Gigabyte Control Center нарушало работу видеокарт Nvidia. Компания исправила проблему… |
 | 18:10 | 2 | [2026-11-28_1810.md](2026-11-28_1810.md) | Настоящая «задача трёх тел»: в 28 световых годах от Земли открыли необычную тройную звёзд… |
