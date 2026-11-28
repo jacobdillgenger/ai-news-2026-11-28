@@ -1,10 +1,11 @@
 # AI News · 28 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **32** digests · **86** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **33** digests · **88** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 18:10 | 2 | [2026-11-28_1810.md](2026-11-28_1810.md) | Настоящая «задача трёх тел»: в 28 световых годах от Земли открыли необычную тройную звёзд… |
 | 17:24 | 3 | [2026-11-28_1724.md](2026-11-28_1724.md) | Slack vs. Miro: Team Communication or Visual Collaboration? |
 | 16:33 | 2 | [2026-11-28_1633.md](2026-11-28_1633.md) | До 96 ГБ ОЗУ на самом процессоре или до 192 ГБ, но на системной плате. Такими будут Intel… |
 | 16:16 | 2 | [2026-11-28_1616.md](2026-11-28_1616.md) | Wenn KI die KI überwacht: Neue Studie deckt Lücken in gängigen Sicherheitstests auf |
