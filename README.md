@@ -1,10 +1,11 @@
 # AI News · 28 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **9** digests · **15** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **10** digests · **18** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 07:59 | 3 | [2026-11-28_0759.md](2026-11-28_0759.md) | Машина времени от Sharp. Новый смартфон Simple Smartphone 8 получил огромную рамку, три ф… |
 | 07:36 | 1 | [2026-11-28_0736.md](2026-11-28_0736.md) | Excel SUMMEWENNS: So sparst du laut Weltmeister Stunden im Job |
 | 07:12 | 2 | [2026-11-28_0712.md](2026-11-28_0712.md) | Besser trainieren: 6 smarte Fitness-Gadgets für dein Workout |
 | 06:21 | 4 | [2026-11-28_0621.md](2026-11-28_0621.md) | Rockstar verzichtet bei GTA 6 auf generative KI – und sendet damit ein Signal an andere B… |
