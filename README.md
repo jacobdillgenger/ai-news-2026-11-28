@@ -1,10 +1,11 @@
 # AI News · 28 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **4** digests · **6** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **5** digests · **7** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 05:31 | 1 | [2026-11-28_0531.md](2026-11-28_0531.md) | Künstliche Intelligenz: Bürgerbeauftragter: KI droht uns zu überlasten |
 | 05:07 | 2 | [2026-11-28_0507.md](2026-11-28_0507.md) | Plongée dans le monde des IA débridées, ces intelligences artificielles déchaînées pouvan… |
 | 04:46 | 1 | [2026-11-28_0446.md](2026-11-28_0446.md) | Anthropic Shares Close Above IPO Price After Two Sessions Below It |
 | 02:51 | 1 | [2026-11-28_0251.md](2026-11-28_0251.md) | How gamers are using AI and leaked files to clone Grand Theft Auto 6 |
