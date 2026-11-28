@@ -1,10 +1,11 @@
 # AI News · 28 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **26** digests · **69** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **27** digests · **72** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 15:02 | 3 | [2026-11-28_1502.md](2026-11-28_1502.md) | Poetry for Engineers: Prompt Engineering for Odysseus |
 | 14:45 | 4 | [2026-11-28_1445.md](2026-11-28_1445.md) | UK Parliament demands unredacted METR safety report after Anthropic redacts most of the e… |
 | 14:17 | 3 | [2026-11-28_1417.md](2026-11-28_1417.md) | Nvidia разогнала обучение ИИ-моделей до 13 эксафлопс на 12 288 ускорителях |
 | 13:52 | 1 | [2026-11-28_1352.md](2026-11-28_1352.md) | Human Mathematicians Can’t Understand the AI Proof of the Riemann Hypothesis |
