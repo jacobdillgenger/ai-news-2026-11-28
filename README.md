@@ -1,10 +1,11 @@
 # AI News · 28 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **21** digests · **52** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **22** digests · **57** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 13:09 | 5 | [2026-11-28_1309.md](2026-11-28_1309.md) | Kryptografie: KI-Labore sollen brisanten Durchbruch zurückhalten |
 | 12:43 | 1 | [2026-11-28_1243.md](2026-11-28_1243.md) | OpenAI counter-sues Apple over alleged theft of trade secrets |
 | 12:26 | 2 | [2026-11-28_1226.md](2026-11-28_1226.md) | Google Deepmind's "Humanity's First Exam" shows top AI models still fail simple everyday… |
 | 12:01 | 4 | [2026-11-28_1201.md](2026-11-28_1201.md) | SAP préparerait au moins 10 000 suppressions de postes en priorité dans le développement… |
