@@ -1,10 +1,11 @@
 # AI News · 28 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **8** digests · **14** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **9** digests · **15** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 07:36 | 1 | [2026-11-28_0736.md](2026-11-28_0736.md) | Excel SUMMEWENNS: So sparst du laut Weltmeister Stunden im Job |
 | 07:12 | 2 | [2026-11-28_0712.md](2026-11-28_0712.md) | Besser trainieren: 6 smarte Fitness-Gadgets für dein Workout |
 | 06:21 | 4 | [2026-11-28_0621.md](2026-11-28_0621.md) | Rockstar verzichtet bei GTA 6 auf generative KI – und sendet damit ein Signal an andere B… |
 | 05:56 | 1 | [2026-11-28_0556.md](2026-11-28_0556.md) | Woman evicted after landlord's AI assistant told her she could delay rent |
