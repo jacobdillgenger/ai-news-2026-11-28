@@ -1,10 +1,11 @@
 # AI News · 28 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **12** digests · **24** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **13** digests · **26** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 09:07 | 2 | [2026-11-28_0907.md](2026-11-28_0907.md) | ‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings |
 | 08:49 | 1 | [2026-11-28_0849.md](2026-11-28_0849.md) | Fujitsu везёт в Европу серверы Monaka с 2-нм процессорами: охлаждение потребляет на 80% м… |
 | 08:30 | 5 | [2026-11-28_0830.md](2026-11-28_0830.md) | ИИ-агенты начали атаковать критическую инфраструктуру — Швейцария подтвердила три инциден… |
 | 07:59 | 3 | [2026-11-28_0759.md](2026-11-28_0759.md) | Машина времени от Sharp. Новый смартфон Simple Smartphone 8 получил огромную рамку, три ф… |
