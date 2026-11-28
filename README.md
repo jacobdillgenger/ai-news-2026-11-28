@@ -1,10 +1,11 @@
 # AI News · 28 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **29** digests · **79** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **30** digests · **81** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 16:16 | 2 | [2026-11-28_1616.md](2026-11-28_1616.md) | Wenn KI die KI überwacht: Neue Studie deckt Lücken in gängigen Sicherheitstests auf |
 | 15:48 | 3 | [2026-11-28_1548.md](2026-11-28_1548.md) | Terence Tao sees AI ushering in "Big Math," but calls major tech firms' proofs "toxic was… |
 | 15:26 | 4 | [2026-11-28_1526.md](2026-11-28_1526.md) | Terrence Tao erwartet "Big Math", nennt aktuelle KI-Beweise aber "Giftmüll" |
 | 15:02 | 3 | [2026-11-28_1502.md](2026-11-28_1502.md) | Poetry for Engineers: Prompt Engineering for Odysseus |
