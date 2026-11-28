@@ -1,10 +1,11 @@
 # AI News · 28 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **40** digests · **110** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **41** digests · **112** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 21:18 | 2 | [2026-11-28_2118.md](2026-11-28_2118.md) | Сотрудники Rockstar Games проголосовали против профсоюза: 75% высказались против объедине… |
 | 21:02 | 1 | [2026-11-28_2102.md](2026-11-28_2102.md) | Нидерланды выступили против ограничений США на продажи оборудования ASML Китаю |
 | 20:35 | 1 | [2026-11-28_2035.md](2026-11-28_2035.md) | Два американских партнёра Nvidia оказались связаны с китайскими компаниями, обходящими эк… |
 | 20:10 | 3 | [2026-11-28_2010.md](2026-11-28_2010.md) | Samsung is testing a feature that changes the angle of photos you’ve already taken |
