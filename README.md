@@ -1,10 +1,11 @@
 # AI News · 28 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **43** digests · **116** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **44** digests · **119** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 23:27 | 3 | [2026-11-28_2327.md](2026-11-28_2327.md) | Волосы вместо электродов: учёные придумали eHAIR — новый способ считывать активность мозга |
 | 22:04 | 3 | [2026-11-28_2204.md](2026-11-28_2204.md) | ИИ-система получила разрешение FDA оценивать риск рака груди на пять лет вперёд |
 | 21:38 | 1 | [2026-11-28_2138.md](2026-11-28_2138.md) | AI teaches a 5-metric-ton construction loader to perform acrobatics |
 | 21:18 | 2 | [2026-11-28_2118.md](2026-11-28_2118.md) | Сотрудники Rockstar Games проголосовали против профсоюза: 75% высказались против объедине… |
