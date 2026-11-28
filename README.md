@@ -1,10 +1,11 @@
 # AI News · 28 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **30** digests · **81** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **31** digests · **83** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 16:33 | 2 | [2026-11-28_1633.md](2026-11-28_1633.md) | До 96 ГБ ОЗУ на самом процессоре или до 192 ГБ, но на системной плате. Такими будут Intel… |
 | 16:16 | 2 | [2026-11-28_1616.md](2026-11-28_1616.md) | Wenn KI die KI überwacht: Neue Studie deckt Lücken in gängigen Sicherheitstests auf |
 | 15:48 | 3 | [2026-11-28_1548.md](2026-11-28_1548.md) | Terence Tao sees AI ushering in "Big Math," but calls major tech firms' proofs "toxic was… |
 | 15:26 | 4 | [2026-11-28_1526.md](2026-11-28_1526.md) | Terrence Tao erwartet "Big Math", nennt aktuelle KI-Beweise aber "Giftmüll" |
