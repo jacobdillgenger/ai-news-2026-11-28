@@ -1,10 +1,11 @@
 # AI News · 28 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **19** digests · **49** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **20** digests · **51** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 12:26 | 2 | [2026-11-28_1226.md](2026-11-28_1226.md) | Google Deepmind's "Humanity's First Exam" shows top AI models still fail simple everyday… |
 | 12:01 | 4 | [2026-11-28_1201.md](2026-11-28_1201.md) | SAP préparerait au moins 10 000 suppressions de postes en priorité dans le développement… |
 | 11:39 | 5 | [2026-11-28_1139.md](2026-11-28_1139.md) | Доказательство гипотезы Римана сократили в 150 раз — и снова без Claude не обошлось |
 | 11:15 | 1 | [2026-11-28_1115.md](2026-11-28_1115.md) | Android-Integration für ChatGPT: Steuerung von Anrufen, SMS und Medien |
